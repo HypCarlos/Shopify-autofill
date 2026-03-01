@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 320px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #1a1a2e;
+  color: #e0e0e0;
+}
+
+.container {
+  padding: 16px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.header h1 {
+  font-size: 16px;
+  color: #ffffff;
+}
+
+/* Toggle switch */
+.toggle {
+  position: relative;
+  width: 44px;
+  height: 24px;
+}
+
+.toggle input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: #555;
+  border-radius: 24px;
+  transition: 0.3s;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.toggle input:checked + .slider {
+  background: #6c5ce7;
+}
+
+.toggle input:checked + .slider::before {
+  transform: translateX(20px);
+}
+
+/* Status bar */
+.status {
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.status.on {
+  background: #6c5ce722;
+  color: #a29bfe;
+}
+
+.status.off {
+  background: #ff757522;
+  color: #ff7575;
+}
+
+/* Option row */
+.option-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  background: #16213e;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.option-label {
+  font-size: 13px;
+  color: #e0e0e0;
+}
+
+/* Form */
+#info-form label {
+  display: block;
+  font-size: 11px;
+  color: #aaa;
+  margin-bottom: 3px;
+  margin-top: 8px;
+}
+
+#info-form input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #333;
+  border-radius: 6px;
+  background: #16213e;
+  color: #e0e0e0;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+#info-form input:focus {
+  border-color: #6c5ce7;
+}
+
+#save-btn {
+  width: 100%;
+  margin-top: 14px;
+  padding: 10px;
+  background: #6c5ce7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#save-btn:hover {
+  background: #5a4bd1;
+}
+
+.save-msg {
+  text-align: center;
+  margin-top: 8px;
+  font-size: 13px;
+  color: #55efc4;
+  font-weight: 600;
+}
+
+.hidden {
+  display: none;
+}
